@@ -6,12 +6,9 @@
 * [Quick Start](Quick-Start)
 
 <details>
-<summary><b>Documentation</b></summary>
+<summary><b>New Feature</b></summary>
 
-* [Usage Guide](Usage)
-* [API Reference](API-Reference)
-* [Examples](Examples)
-* [FAQ](FAQ)
+* [Color Picker](ColorPicker)
 
 </details>
 
