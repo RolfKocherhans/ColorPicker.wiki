@@ -1,7 +1,7 @@
 Documentation
 
 ## Getting Started
-- [IDocumentation/Getting-Started]]
+- [[Documentation/Getting-Started]]
 ## Other Subpages
 - [[Documentation/Installation]]
 - [[Documentation/Configuration]]
