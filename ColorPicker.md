@@ -48,26 +48,3 @@ You can quickly explore the available commands and implementation examples direc
 
 ![](https://github.com/RolfKocherhans/ColorPicker/blob/main/wiki_images/ColorPicker/ColorPicker.png)
 
----
-
-## Typical Use Cases
-
-The library is especially useful for:
-
-- graphic or design applications
-- theme editors
-- drawing tools
-- preference dialogs
-- any project requiring user-defined color selection
-
----
-
-## Compatibility
-
-| Platform | Supported |
-|---|---|
-| macOS | ✅ |
-| Windows | ✅ |
-| Linux | ✅ |
-| Standalone Applications | ✅ |
-
