@@ -16,12 +16,20 @@
 </details>
 
 <details>
-<summary><b>Development</b></summary>
+<summary><b>Documentation</b></summary>
 
-* [Contributing](Contributing)
-* [Architecture](Architecture)
-* [Troubleshooting](Troubleshooting)
-* [Roadmap](Roadmap)
+* [Usage Guide](Usage)
+* [API Reference](API-Reference)
+* [Examples](Examples)
+* [FAQ](FAQ)
+
+</details>
+
+
+<details>
+<summary><b>New Features</b></summary>
+
+* [Color Picker](ColorPicker)
 
 </details>
 
