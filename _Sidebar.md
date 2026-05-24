@@ -6,7 +6,7 @@
 * [Quick Start](Quick-Start)
 
 <details>
-<summary><b>New Feature</b></summary>
+<summary><b>New Features</b></summary>
 
 * [Color Picker](ColorPicker)
 
