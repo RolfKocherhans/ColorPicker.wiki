@@ -5,20 +5,35 @@
 * [Installation](Installation)
 * [Quick Start](Quick-Start)
 
-## Documentation
+<details>
+<summary><b>Documentation</b></summary>
+
 * [Usage Guide](Usage)
 * [API Reference](API-Reference)
 * [Examples](Examples)
+* [FAQ](FAQ)
 
-## Development
+</details>
+
+<details>
+<summary><b>Development</b></summary>
+
 * [Contributing](Contributing)
 * [Architecture](Architecture)
 * [Troubleshooting](Troubleshooting)
+* [Roadmap](Roadmap)
 
-## Resources
+</details>
+
+<details>
+<summary><b>Resources</b></summary>
+
 * [GitHub Repository](https://github.com/RolfKocherhans/ColorPicker)
 * [Issues](https://github.com/RolfKocherhans/ColorPicker/issues)
+* [Releases](https://github.com/RolfKocherhans/ColorPicker/releases)
 * [License](License)
+
+</details>
 
 ---
 
