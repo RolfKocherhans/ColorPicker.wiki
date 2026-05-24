@@ -6,6 +6,4 @@ Introduced in version 1.0
 
 
 stack:
-
-[text](https://github.com/RolfKocherhans/ColorPicker/blob/main/ColorPicker.livecode)
 [Download](https://github.com/RolfKocherhans/ColorPicker/raw/refs/heads/main/ColorPicker.livecode)
