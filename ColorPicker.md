@@ -4,11 +4,12 @@ What it does: it creates a standard color picker for each operating system (macO
 
 How to use it: instruction are in the built in Dictionary or in the sample stack.
 
+stack:
+[Download](https://github.com/RolfKocherhans/ColorPicker/raw/refs/heads/main/ColorPicker.livecode)
 
 Sc reenshot:
 
 ![](https://github.com/RolfKocherhans/ColorPicker/blob/main/wiki_images/ColorPicker/ColorPicker.png)
 
 
-stack:
-[Download](https://github.com/RolfKocherhans/ColorPicker/raw/refs/heads/main/ColorPicker.livecode)
+
