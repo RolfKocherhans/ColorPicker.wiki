@@ -11,9 +11,7 @@ Explore documentation for this new control in the built-in HyperXTalk Dictionary
 
 ## 📦 Sample Stack Download
 
-Download the example stack here:
-
-👉 [Download PasswordFieldSample.hyperxtalk](https://github.com/RolfKocherhans/ColorPicker/raw/refs/heads/main/_test_stacks/Password%20Field/PasswordFieldSample.hyperxtalk)
+Download the example stack here: 👉 [Download PasswordFieldSample.hyperxtalk](https://github.com/RolfKocherhans/ColorPicker/raw/refs/heads/main/_test_stacks/Password%20Field/PasswordFieldSample.hyperxtalk)
 
 ---
 
