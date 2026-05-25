@@ -1,49 +1,16 @@
-# Native Cross-Platform Color Picker for LiveCode
+# Native Cross-Platform Password Field
 
-### Introduced in Version 1.0
-
-Bring the familiar native color selection experience directly into your LiveCode projects.
-
-The **ColorPicker** library provides a fully integrated **native color picker dialog** for all major desktop operating systems, including:
-
-- **macOS**
-- **Windows**
-- **Linux**
-
-Unlike custom-drawn solutions, this library uses the operating system’s own standard color picker interface, ensuring a familiar and professional user experience on every platform.
-
-It also works seamlessly in **standalone applications**, making it ideal for both development tools and production-ready desktop software.
-
----
-
-## Features
-
-- Native OS color picker dialogs
-- Cross-platform support
-- Standalone compatible
-- Easy integration into existing stacks
-- Clean and lightweight implementation
-
----
-
-## How to Use
-
-Detailed usage instructions are included in:
-
-- the built-in **Dictionary**
-- the included **sample stack**
-
-You can quickly explore the available commands and implementation examples directly from the provided demo project.
-
+### Introduced in Version 0.9.11
 ---
 
 ## Sample Stack Download
 
 📦 **Download the example stack:**  
-[Download ColorPicker.livecode](https://github.com/RolfKocherhans/ColorPicker/raw/refs/heads/main/ColorPicker.livecode)
+[Download ColorPicker.livecode](https://github.com/RolfKocherhans/ColorPicker/raw/refs/heads/main/_test_stacks/Password%20Field/PasswordFieldSample.hyperxtalk)
 
 ---
 
 ## Screenshot
 
-![](https://github.com/RolfKocherhans/ColorPicker/blob/main/wiki_images/ColorPicker/ColorPicker.png)
+![](https://github.com/RolfKocherhans/ColorPicker/blob/main/_wiki_images/Password%20Field/PasswordFieldSample.png)
+
