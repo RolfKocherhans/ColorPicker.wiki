@@ -5,29 +5,20 @@
 * [Installation](Installation)
 * [Quick Start](Quick-Start)
 
+
+<!-- ****** Start Nested New Features Menu ****** -->
 <details>
 <summary><b>New Features</b></summary>
 
 <details>
 <summary><b>0.9.11</b></summary>
-* [Color Picker](ColorPicker)
-* [Password Field](PasswordField)
-</details>
-
-
-</details>
-
-
-
-<details>
-<summary><b>New Features</b></summary>
-
-**0.9.11**
 
 * [Color Picker](ColorPicker)
 * [Password Field](PasswordField)
 
 </details>
+</details>
+<!-- ****** End Nested New Features Menu ****** -->
 
 
 
