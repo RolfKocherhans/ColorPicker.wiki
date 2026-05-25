@@ -1,4 +1,4 @@
-# 🔐 Native Cross-Platform Password Field
+# 🔐 Password Field
 
 > **Introduced in HyperXTalk Version 0.9.11**
 
