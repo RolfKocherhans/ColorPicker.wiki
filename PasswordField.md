@@ -1,6 +1,6 @@
 # Native Cross-Platform Password Field
 
-### Introduced in Version 0.9.11
+### Introduced in HyperXTalk Version 0.9.11
 ---
 Explore documentation for this new control in the built-in HyperXTalk Dictionary.
 ---
