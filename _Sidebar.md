@@ -10,13 +10,29 @@
 
 <details>
 <summary><b>0.9.11</b></summary>
+* [Color Picker](ColorPicker)
+* [Password Field](PasswordField)
+</details>
+
+
+</details>
+
+
+
+<details>
+<summary><b>New Features</b></summary>
+
+**0.9.11**
 
 * [Color Picker](ColorPicker)
 * [Password Field](PasswordField)
 
 </details>
 
-</details>
+
+
+
+
 
 <details>
 <summary><b>Documentation</b></summary>
