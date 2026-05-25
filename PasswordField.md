@@ -7,7 +7,7 @@
 ## 📖 Documentation
 
 Explore documentation for this new control in the built-in **HyperXTalk Dictionary**.
-
+Explore documentation for this new control in the built-in HyperXTalk Dictionary, or download the sample stack and review the scripts.
 ---
 
 ## 📦 Sample Stack Download
