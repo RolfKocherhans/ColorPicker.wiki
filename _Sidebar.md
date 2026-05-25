@@ -7,11 +7,14 @@
 
 <details>
 <summary><b>New Features</b></summary>
-<summary><b>0.9.11</b></summary>
 
+<details>
+<summary><b>0.9.11</b></summary>
 
 * [Color Picker](ColorPicker)
 * [Password Field](PasswordField)
+
+</details>
 
 </details>
 
@@ -24,7 +27,6 @@
 * [FAQ](FAQ)
 
 </details>
-
 
 <details>
 <summary><b>Resources</b></summary>
