@@ -3,7 +3,7 @@
 ## Getting Started
 * [Home](Home)
 * [History](History)
-* [Plugins](Plugins)
+* [Community Plugins](Plugins)
 
 
 <!-- ****** Start Nested New Features Menu ****** -->
