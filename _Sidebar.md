@@ -13,7 +13,6 @@
 <details>
 <summary><b>0.9.11</b></summary>
 
-* [Color Picker](ColorPicker)
 * [Password Field](PasswordField)
 
 </details>
