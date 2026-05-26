@@ -1,4 +1,4 @@
-# Welcome to HaypeXTalk
+# Welcome to HyperXTalk
 
 > *The spirit of HyperCard is back — faster, smarter, and everywhere.*
 
@@ -11,9 +11,9 @@ Remember when software felt magical?
 When creating an app was as simple as writing ideas in plain English?  
 When experimentation was fun, instant, and deeply creative?
 
-**HaypeXTalk** brings that magic back.
+**HyperXTalk** brings that magic back.
 
-Inspired by the legendary HyperCard system, HaypeXTalk reimagines the idea for the modern world: a powerful, cross-platform environment where anyone can build interactive applications, tools, games, educational software, prototypes, and digital experiences using an incredibly natural scripting language.
+Inspired by the legendary HyperCard system, HyperXTalk reimagines the idea for the modern world: a powerful, cross-platform environment where anyone can build interactive applications, tools, games, educational software, prototypes, and digital experiences using an incredibly natural scripting language.
 
 No endless boilerplate.  
 No complicated setup.  
@@ -23,11 +23,11 @@ Just ideas — brought to life.
 
 ---
 
-# What Makes HaypeXTalk Special?
+# What Makes HyperXTalk Special?
 
 ## English-Like Programming
 
-HaypeXTalk speaks your language.
+HyperXTalk speaks your language.
 
 Its scripting system is designed to read almost like natural English, making programming feel intuitive and human.
 
@@ -39,13 +39,13 @@ go to next card
 
 You do not need years of programming experience to start creating something amazing.
 
-Whether you are a beginner, an artist, a teacher, a game designer, or a seasoned developer looking for rapid prototyping power, HaypeXTalk removes friction and replaces it with creativity.
+Whether you are a beginner, an artist, a teacher, a game designer, or a seasoned developer looking for rapid prototyping power, HyperXTalk removes friction and replaces it with creativity.
 
 ---
 
 ## Build Once — Run Everywhere
 
-HaypeXTalk is fully cross-platform.
+HyperXTalk is fully cross-platform.
 
 Create your project once and run it across multiple operating systems with the same elegant workflow.
 
@@ -66,7 +66,7 @@ Dependencies.
 Configuration files.  
 Complex build pipelines.
 
-HaypeXTalk takes a radically different approach.
+HyperXTalk takes a radically different approach.
 
 You can create interfaces, logic, navigation, and interactions almost instantly — often in minutes instead of days.
 
@@ -78,7 +78,7 @@ The result is a development experience that feels alive.
 
 # Designed for Dreamers and Makers
 
-HaypeXTalk is perfect for:
+HyperXTalk is perfect for:
 
 - Interactive storytelling
 - Educational software
@@ -97,7 +97,7 @@ If you can imagine it, you can build it.
 
 # The Return of Human-Centered Software
 
-HaypeXTalk is more than a programming tool.
+HyperXTalk is more than a programming tool.
 
 It is a philosophy.
 
@@ -107,13 +107,13 @@ A belief that creativity should come first.
 
 A belief that powerful tools do not need to be complicated.
 
-For longtime HyperCard fans, HaypeXTalk feels like rediscovering an old superpower.
+For longtime HyperCard fans, HyperXTalk feels like rediscovering an old superpower.
 
 For new creators, it opens the door to a completely new world of possibilities.
 
 ---
 
-# Why Developers Love HaypeXTalk
+# Why Developers Love HyperXTalk
 
 - Easy to learn
 - Extremely fast to prototype with
@@ -123,7 +123,7 @@ For new creators, it opens the door to a completely new world of possibilities.
 - Perfect for creative experimentation
 - Inspired by one of the most revolutionary software ideas ever created
 
-HaypeXTalk empowers creators to focus on ideas instead of fighting technology.
+HyperXTalk empowers creators to focus on ideas instead of fighting technology.
 
 ---
 
@@ -131,7 +131,7 @@ HaypeXTalk empowers creators to focus on ideas instead of fighting technology.
 
 The original HyperCard changed the way people thought about software.
 
-HaypeXTalk continues that legacy for a new generation.
+HyperXTalk continues that legacy for a new generation.
 
 Simple.  
 Powerful.  
@@ -140,4 +140,4 @@ Human.
 
 Welcome to the future of expressive programming.
 
-Welcome to **HaypeXTalk**.
+Welcome to **HyperXTalk**.
