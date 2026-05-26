@@ -141,3 +141,5 @@ Human.
 Welcome to the future of expressive programming.
 
 Welcome to **HyperXTalk**.
+
+HyperXTalk (hxt) is an GPLv3-licensed Open Source Rapid Application Development environment.
