@@ -26,10 +26,7 @@
 <details>
 <summary><b>Complete Feature List (A–Z)</b></summary>
 
-
-
 * [Password Field](PasswordField)
-
 
 </details>
 <!-- ****** End Nested Complete Feature List Menu ****** -->
